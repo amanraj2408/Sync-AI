@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "auth:test": "node scripts/test_neon_auth_signup.mjs"
+  },
+  "dependencies": {
+    "@neon/auth": "^0.9.0",
+    "@neon/config": "^1.16.0",
+    "@neon/env": "^2.1.27",
+    "dotenv": "^18.0.10"
+  }
+}
